@@ -15,6 +15,17 @@ make build
 
 The first check downloads isolated pre-commit environments. Tests use the installed entry point and Pioreactor's command registry, with a simulated job in place of a live MQTT connection. You can run just the tests with `make test`. The wheel appears in `dist/`.
 
+## Agent skills
+
+The repository includes four optional [Agent Skills](.agents/skills). Tools that support repository skills can discover them in your new checkout. You can also read the guides directly.
+
+| Skill | Example request |
+| --- | --- |
+| [Plugin jobs](.agents/skills/pioreactor-plugin-jobs/SKILL.md) | Add an editable MQTT setting and test its setter. |
+| [CLI](.agents/skills/pioreactor-cli/SKILL.md) | Find out why my installed plugin is missing from `pio run --help`. |
+| [Automations](.agents/skills/pioreactor-automations/SKILL.md) | Test that my LED automation registers without starting hardware. |
+| [Calibrations](.agents/skills/pioreactor-calibration-dev/SKILL.md) | Migrate my calibration curve and test both prediction directions. |
+
 ## Make it yours
 
 Start in [the example module](src/pioreactor_example/__init__.py). Change the message default and run the tests. Then rename the following together.
