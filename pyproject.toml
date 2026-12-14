@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pioreactor-example"
+version = "0.1.0"
+description = "A Pioreactor job that publishes an editable message"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["click"]
+
+[project.entry-points."pioreactor.plugins"]
+pioreactor_example = "pioreactor_example"
+
+[project.optional-dependencies]
+dev = [
+    "pioreactor==26.13.0",
+    "pytest>=9,<10",
+    "pre-commit>=4,<5",
+    "PyYAML>=6,<7",
+    "build>=1,<2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
